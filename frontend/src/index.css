@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 199 37% 95%;
+  --foreground: 207 37% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 207 37% 15%;
+  --primary: 167 45% 39%;
+  --primary-foreground: 0 0% 100%;
+  --border: 210 26% 86%;
+  --muted: 198 33% 90%;
+  --muted-foreground: 210 20% 38%;
+}
+
+.dark {
+  --background: 206 30% 10%;
+  --foreground: 203 28% 92%;
+  --card: 207 25% 14%;
+  --card-foreground: 203 28% 92%;
+  --primary: 168 46% 47%;
+  --primary-foreground: 206 30% 10%;
+  --border: 206 20% 26%;
+  --muted: 206 20% 22%;
+  --muted-foreground: 203 14% 68%;
+}
+
+body {
+  margin: 0;
+  min-width: 0;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 6% 10%, rgba(47, 166, 142, 0.18), transparent 30%),
+    radial-gradient(circle at 90% 14%, rgba(94, 167, 216, 0.18), transparent 26%),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
